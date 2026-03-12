@@ -343,3 +343,6 @@ appreciated and we will publicly thank you for it.
 
 Please consult [security vulnerability disclosures and security fix and release process
 document](https://github.com/coredns/coredns/blob/master/.github/SECURITY.md)
+
+
+> Automated agentic update: 2026-03-12T17:11:13.961Z
